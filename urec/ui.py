@@ -1,6 +1,6 @@
 """Drawing helpers shared by the register and identify screens.
 
-Owner: Sathish
+Owner: Joenish
 """
 from __future__ import annotations
 

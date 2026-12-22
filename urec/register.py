@@ -1,6 +1,6 @@
 """Face ID-style registration: a guided scan from several angles.
 
-Owner: Nishanth
+Owner: Joenish
 
 The person follows five prompts (straight, turn one way, the other way, tilt one way,
 the other way). A frame is only kept when exactly one face is visible, it is close
