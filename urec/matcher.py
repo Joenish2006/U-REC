@@ -5,7 +5,7 @@ Owner: Joenish
 Each registered person has many stored embeddings (one per scan frame). A new face
 gets the name of the closest stored embedding (cosine similarity), but only if that
 similarity reaches the threshold. Below the threshold it is Unknown, so strangers are
-never forced into a teammate's name.
+never forced into a registered person's name.
 """
 from __future__ import annotations
 

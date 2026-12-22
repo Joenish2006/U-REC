@@ -151,9 +151,9 @@ urec/
   config.py · models.py · runtime.py · camera.py · ui.py
 tests/                 python -m unittest  (no camera needed)
   test_matcher.py      3 tests · Joenish
-  test_register.py     2 tests · Nishanth
-  test_live_view.py    9 tests · Sathish
-  test_database.py     3 tests · Thanigai
+  test_register.py     2 tests · Joenish
+  test_live_view.py    9 tests · Joenish
+  test_database.py     3 tests · Joenish
 ```
 
 </details>
@@ -186,13 +186,6 @@ YuNet (MIT), SFace (Apache-2.0), YOLOX (Apache-2.0). **InsightFace's pretrained
 models are for non-commercial research only**, so use the `opencv` backend for
 commercial work.
 
-## Team
+## Author
 
-Built by **Team Rocognance**, B.Tech Robotics and Automation, Lovely Professional University.
-
-| | Focus |
-|---|---|
-| **Joenish** | lead · recognition core · CLI · web view · launchers |
-| **Nishanth** | face registration |
-| **Sathish** | live view · body detection · tracking |
-| **Thanigai** | database · testing |
+Built by **Joenish**, B.Tech Robotics and Automation, Lovely Professional University.

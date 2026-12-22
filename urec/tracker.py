@@ -1,6 +1,6 @@
 """Follows each person between frames and smooths their label by voting.
 
-Owner: Sathish
+Owner: Joenish
 
 Without this, the label would flicker whenever one frame is misread. Each track keeps
 the last few recognition results ("votes"); it is shown as a name only when that name
