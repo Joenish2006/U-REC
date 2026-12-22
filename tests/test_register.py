@@ -1,6 +1,6 @@
 """Tests for register.py: head pose and the guided scan steps.
 
-Owner: Nishanth
+Owner: Joenish
 """
 import unittest
 

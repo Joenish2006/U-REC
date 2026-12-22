@@ -1,6 +1,6 @@
 """Tests for tracker.py and identify.py: stable labels and face-to-body linking.
 
-Owner: Sathish
+Owner: Joenish
 """
 import unittest
 
@@ -17,20 +17,20 @@ class TrackerTest(unittest.TestCase):
     def test_same_person_keeps_track_and_votes(self):
         t = Tracker(window=5)
         (a,) = t.update([[0, 0, 100, 200]])
-        a.vote("Nishanth", 0.7)
+        a.vote("Joenish", 0.7)
         (b,) = t.update([[5, 3, 104, 205]])
         self.assertIs(a, b)
-        b.vote("Nishanth", 0.8)
-        self.assertEqual(b.label(min_votes=2), ("Nishanth", 0.8))
+        b.vote("Joenish", 0.8)
+        self.assertEqual(b.label(min_votes=2), ("Joenish", 0.8))
 
     def test_one_vote_is_not_enough(self):
         (a,) = Tracker().update([[0, 0, 100, 200]])
-        a.vote("Nishanth", 0.7)
+        a.vote("Joenish", 0.7)
         self.assertEqual(a.label(min_votes=2), (None, 0.0))
 
     def test_unknown_votes_win_ties_against_names(self):
         (a,) = Tracker().update([[0, 0, 100, 200]])
-        for name in ("Nishanth", "Nishanth", None, None, None):
+        for name in ("Joenish", "Joenish", None, None, None):
             a.vote(name, 0.5)
         self.assertEqual(a.label(min_votes=2), (None, 0.0))
 

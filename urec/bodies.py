@@ -1,6 +1,6 @@
 """Whole-body person detection with YOLOX (Apache-2.0), run through ONNX Runtime.
 
-Owner: Sathish
+Owner: Joenish
 """
 from __future__ import annotations
 

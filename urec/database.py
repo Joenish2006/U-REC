@@ -1,6 +1,6 @@
 """Local SQLite store of registered people. Stores embeddings (numbers) only, never photos.
 
-Owner: Thanigai
+Owner: Joenish
 
 Embeddings are kept per backend, because OpenCV (128 numbers) and InsightFace
 (512 numbers) can't be compared with each other. Switching backend means re-registering.

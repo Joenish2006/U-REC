@@ -12,12 +12,12 @@ from urec.matcher import Matcher
 
 class MatcherTest(unittest.TestCase):
     def setUp(self):
-        self.m = Matcher({"Nishanth": np.stack([unit(1, 0, 0), unit(0.9, 0.1, 0)]),
-                          "Sathish": np.stack([unit(0, 1, 0)])}, threshold=0.5)
+        self.m = Matcher({"Joenish": np.stack([unit(1, 0, 0), unit(0.9, 0.1, 0)]),
+                          "Person B": np.stack([unit(0, 1, 0)])}, threshold=0.5)
 
     def test_known_face(self):
         name, score = self.m.match(unit(1, 0.05, 0))
-        self.assertEqual(name, "Nishanth")
+        self.assertEqual(name, "Joenish")
         self.assertGreater(score, 0.9)
 
     def test_stranger_is_unknown(self):

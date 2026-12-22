@@ -1,6 +1,6 @@
 """Live identification: green box + name for known people, red "Unknown" box otherwise.
 
-Owner: Sathish
+Owner: Joenish
 
 Each frame:
   1. YOLOX finds every person's whole body.

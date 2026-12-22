@@ -1,6 +1,6 @@
 """Opens the webcam the same way on Windows and Linux.
 
-Owner: Sathish
+Owner: Joenish
 """
 from __future__ import annotations
 
